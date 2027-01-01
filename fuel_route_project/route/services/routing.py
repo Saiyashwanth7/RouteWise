@@ -13,8 +13,8 @@ from django.conf import settings
 
 logger = logging.getLogger(__name__)
 
-ORS_BASE = "https://api.openrouteservice.org/v2/directions/driving-car/geojson"
-
+# ORS_BASE = "https://api.openrouteservice.org/v2/directions/driving-car/geojson"
+ORS_BASE = "https://api.heigit.org/openrouteservice/v2/directions/driving-car/geojson"
 
 def get_route(
     start_coords: list[float, float],  # [lon, lat]
